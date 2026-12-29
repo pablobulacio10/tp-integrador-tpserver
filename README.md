@@ -1,2 +1,4 @@
-# tp-integrador-tpserver
-trabajo de la universidad de palermo 
+# Trabajo Práctico Integrador - TPServer
+
+## Integrantes
+- Pablo Alfredo Bulacio
